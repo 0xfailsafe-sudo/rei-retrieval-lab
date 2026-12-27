@@ -1,0 +1,136 @@
+{
+  "description": "Historical native Windows synthetic experiment. Independent of this repository's current execution.",
+  "hardware": "AMD Ryzen 9 5950X",
+  "backend_versions": {
+    "numpy": "2.5.5",
+    "chromadb": "1.5.9",
+    "qdrant": "1.18.3"
+  },
+  "requested_cpu_threads": 2,
+  "dimensions": 1024,
+  "records": 6144,
+  "query_count": 32,
+  "matrix_bytes": 25165824,
+  "ann_index_ready": true,
+  "indexed_vectors_count": 6016,
+  "measurements": {
+    "matrix_f32_exact": {
+      "first_query_after_readback_ms": 10.6132,
+      "warm": {
+        "n": 31,
+        "p50_ms": 6.3256,
+        "p95_ms": 9.0044,
+        "max_ms": 9.0596
+      },
+      "all": {
+        "n": 32,
+        "p50_ms": 6.6016,
+        "p95_ms": 9.0596,
+        "max_ms": 10.6132
+      },
+      "mean_recall_at10": 1.0,
+      "min_recall_at10": 1.0,
+      "top1_correct": 32,
+      "max_score_error": 7.880493146927847e-08,
+      "queries": 32
+    },
+    "chroma_native": {
+      "first_query_after_readback_ms": 27.6656,
+      "warm": {
+        "n": 31,
+        "p50_ms": 11.4577,
+        "p95_ms": 12.3736,
+        "max_ms": 14.0059
+      },
+      "all": {
+        "n": 32,
+        "p50_ms": 11.4845,
+        "p95_ms": 14.0059,
+        "max_ms": 27.6656
+      },
+      "mean_recall_at10": 1.0,
+      "min_recall_at10": 1.0,
+      "top1_correct": 32,
+      "max_score_error": 3.768281553462316e-07,
+      "queries": 32
+    },
+    "qdrant_server_exact": {
+      "first_query_after_readback_ms": 6.3035,
+      "warm": {
+        "n": 31,
+        "p50_ms": 4.794,
+        "p95_ms": 27.5615,
+        "max_ms": 29.3852
+      },
+      "all": {
+        "n": 32,
+        "p50_ms": 4.8315,
+        "p95_ms": 27.5615,
+        "max_ms": 29.3852
+      },
+      "mean_recall_at10": 1.0,
+      "min_recall_at10": 1.0,
+      "top1_correct": 32,
+      "max_score_error": 9.219895358292263e-08,
+      "queries": 32
+    },
+    "qdrant_server_ann": {
+      "first_query_after_readback_ms": 4.6024,
+      "warm": {
+        "n": 31,
+        "p50_ms": 4.1759,
+        "p95_ms": 27.412,
+        "max_ms": 29.616
+      },
+      "all": {
+        "n": 32,
+        "p50_ms": 4.1799,
+        "p95_ms": 27.412,
+        "max_ms": 29.616
+      },
+      "mean_recall_at10": 1.0,
+      "min_recall_at10": 1.0,
+      "top1_correct": 32,
+      "max_score_error": 9.219895358292263e-08,
+      "queries": 32
+    },
+    "json_scalar_subset": {
+      "first_query_after_readback_ms": 1684.2186,
+      "warm": {
+        "n": 7,
+        "p50_ms": 339.5552,
+        "p95_ms": 1669.8381,
+        "max_ms": 1669.8381
+      },
+      "all": {
+        "n": 8,
+        "p50_ms": 590.7087,
+        "p95_ms": 1684.2186,
+        "max_ms": 1684.2186
+      },
+      "mean_recall_at10": 1.0,
+      "min_recall_at10": 1.0,
+      "top1_correct": 8,
+      "max_score_error": 2.220446049250313e-16,
+      "queries": 8
+    }
+  },
+  "scalar_paired_speedup": {
+    "matrix_f32_exact": {
+      "n": 8,
+      "median_scalar_over_arm": 84.297
+    },
+    "chroma_native": {
+      "n": 8,
+      "median_scalar_over_arm": 45.779
+    },
+    "qdrant_server_exact": {
+      "n": 8,
+      "median_scalar_over_arm": 61.982
+    },
+    "qdrant_server_ann": {
+      "n": 8,
+      "median_scalar_over_arm": 141.78
+    }
+  }
+}

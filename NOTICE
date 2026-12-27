@@ -1,0 +1,6 @@
+REI Retrieval Lab
+An independent benchmark experiment from Research & Engineering Intelligence (REI).
+Copyright 2026 0xFailSafe contributors.
+
+No third-party source trees, binaries or real datasets are distributed.
+NumPy, ChromaDB and Qdrant retain their respective licenses; links are in the README.
